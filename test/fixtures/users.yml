@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  tenant_id: 1
+  tokens: MyString
+  email: MyString
+  phone: MyString
+  calls_count: 1
+  name: MyString
+  plan: one
+
+two:
+  tenant_id: 1
+  tokens: MyString
+  email: MyString
+  phone: MyString
+  calls_count: 1
+  name: MyString
+  plan: two

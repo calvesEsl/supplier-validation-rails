@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  supplier_import: one
+  size: 1
+  event: MyString
+  event_type: MyString
+
+two:
+  supplier_import: two
+  size: 1
+  event: MyString
+  event_type: MyString

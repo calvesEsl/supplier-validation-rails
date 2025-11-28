@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  xlsx_data: 
+  valid_xlsx_data: 
+  invalid_xlsx_data: 
+  status: MyString
+  total_rows: 1
+  valid_rows: 1
+  invalid_rows: 1
+
+two:
+  user: two
+  xlsx_data: 
+  valid_xlsx_data: 
+  invalid_xlsx_data: 
+  status: MyString
+  total_rows: 1
+  valid_rows: 1
+  invalid_rows: 1

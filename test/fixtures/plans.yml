@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  type: 
+  usage: 1
+  value: 1.5
+  supplier_limit: 1
+  allow_multi_user: false
+
+two:
+  type: 
+  usage: 1
+  value: 1.5
+  supplier_limit: 1
+  allow_multi_user: false

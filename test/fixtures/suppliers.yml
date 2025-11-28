@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  company_name: MyString
+  document: MyString
+  phone_status: MyString
+  normalized_phone: MyString
+  phone_source: MyString
+  phone_raw: MyString
+  supplier_import: one
+
+two:
+  name: MyString
+  company_name: MyString
+  document: MyString
+  phone_status: MyString
+  normalized_phone: MyString
+  phone_source: MyString
+  phone_raw: MyString
+  supplier_import: two
